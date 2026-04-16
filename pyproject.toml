@@ -1,0 +1,12 @@
+[project]
+name = "moving-minesweeper"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "PySide6",
+    "pytest",
+    "hypothesis",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
